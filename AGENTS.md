@@ -84,3 +84,4 @@ Dette repository er kursussiden for **AI i praksis**. Arbejd altid videre i den 
 - `scripts/apps-script/Kode.gs`: referencekopi af Apps Script bag evalueringen. Læse-tokenet må aldrig i repoet
 - `style.css`: fælles styling
 - `README.md`: repository-overblik og udgivelsesinformation
+- `idebank/`: Jespers interne noter og linksamlinger til senere brug. Link ikke til dem fra siderne. Bemærk, at alt på `main` kan hentes direkte af den, der kender adressen
