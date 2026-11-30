@@ -194,6 +194,88 @@ Alt indhold skal være på dansk.</div>
     <p>Det er GitHub Pages: gratis hosting af hjemmesider direkte fra et repo. Det er også sådan, denne kursusside bliver udgivet.</p>
   </section>
 
+  <section id="oevelse-5">
+    <h2>Øvelse 5: Gem din egen AI-opskrift på GitHub</h2>
+    <p>
+      Har du skrevet den samme prompt tre uger i træk, er det tid til at gemme den ordentligt.
+      En <strong>skill</strong> er en opskrift til Claude: en lille mappe med en tekstfil, der fortæller,
+      hvornår opskriften skal bruges, og præcis hvilke trin Claude skal følge. Læg mappen på GitHub,
+      så har du historik, en sikker kopi og noget, du kan dele med kolleger.
+    </p>
+    <div class="explain">
+      <span class="label">GitHub i én sætning</span>
+      Et repo er bare en mappe på nettet, der husker hver ændring. Der er ingen kode i denne øvelse:
+      Claude skriver filerne, og du klikker.
+    </div>
+
+    <div class="exercise">
+      <span class="label">Trin 1: Lad Claude bygge opskriften, ca. 10 min</span>
+      <p>Vælg én opgave, du laver hver uge. Eksemplet her er at gøre et mødereferat til en kort mail til kollegerne. Kopiér prompten ind i Claude:</p>
+      <div class="prompt" data-copy>Hjælp mig med at lave min første Claude-skill og lægge den på GitHub. Jeg er ikke udvikler, så forklar hvert trin, som om jeg aldrig har brugt GitHub.
+
+1. Stil mig først ét spørgsmål: hvilken opgave laver jeg hver uge, som jeg gerne vil have AI til at løse på min måde?
+2. Lav mit svar om til en skill: en mappe med filen SKILL.md, der beskriver, hvornår den skal bruges, og de præcise trin.
+3. Skriv en kort README: hvad skill'en gør på én linje, hvem den er til, og hvordan man installerer den.
+4. Vis mig den færdige mappe, før du gemmer noget.</div>
+      <p>Resultatet er to tekstfiler. Sådan kan <code>SKILL.md</code> se ud for referat-eksemplet:</p>
+      <div class="prompt">---
+name: referat-til-mail
+description: Bruges, når jeg indsætter et mødereferat og beder om en mail til kollegerne.
+---
+1. Find beslutninger, opgaver og frister i referatet.
+2. Skriv en mail på højst 150 ord med overskrifterne Besluttet, Hvem gør hvad og Næste møde.
+3. Skriv i en venlig, kort tone uden fagsprog.
+4. Markér med [TJEK], hvis en frist eller et navn er uklart i referatet.</div>
+    </div>
+
+    <div class="exercise">
+      <span class="label">Trin 2 og 3: Lav repoet, og læg mappen op, ca. 10 min</span>
+      <ol class="steps">
+        <li>Klik på <strong>+</strong> øverst til højre på github.com, og vælg <strong>New repository</strong>.</li>
+        <li>Giv det et kort navn, fx <code>referat-til-mail</code>, og vælg <strong>Private</strong>, så kun du kan se det.</li>
+        <li>Klik <strong>Create repository</strong>. Klik derefter <strong>Add file</strong> og <strong>Upload files</strong>.</li>
+        <li>Træk mappen fra Claude ind i feltet, og klik på den grønne knap <strong>Commit changes</strong>.</li>
+      </ol>
+    </div>
+
+    <div class="exercise">
+      <span class="label">Trin 4: Brug opskriften, ca. 5 min</span>
+      <ol class="steps">
+        <li>Pak mappen som en zip-fil.</li>
+        <li>Upload zip-filen i Claude under skills. Menuen har skiftet navn flere gange, så søg efter <em>Skills</em> eller <em>Plugins</em>, hvis du ikke kan finde den.</li>
+        <li>Åbn en ny samtale, indsæt et fiktivt referat, og skriv »lav en mail til kollegerne«.</li>
+        <li>Tjek mailen selv: er beslutninger, navne og frister rigtige?</li>
+      </ol>
+    </div>
+
+    <h3>Find din næste opskrift</h3>
+    <p>Hver gang du retter Claude, eller beder om det samme to gange, er der en opskrift, der venter på at blive skrevet. Lad Claude finde den:</p>
+    <div class="prompt" data-copy>Kig mine seneste samtaler med dig igennem, og find den opgave, jeg gentager oftest. Fortæl mig, hvad jeg beder om med mine egne ord, hvor ofte jeg gør det, og hvilke trin du følger hver gang. Skriv den derefter som en skill, en kollega kan installere, og vis mig den, før du gemmer noget.</div>
+
+    <h3>Del med kollegerne</h3>
+    <p>
+      Når flere bruger de samme opskrifter, kan I samle dem i ét fælles, privat repo med tre mapper:
+      <code>skills</code> til opskrifterne, <code>stil</code> til jeres tone og målgruppe, og <code>eksempler</code>
+      til de bedste resultater. Vil en kollega ændre en opskrift, sender vedkommende en
+      <strong>pull request</strong>, ligesom i <a href="#oevelse-3">Øvelse 3</a>: du ser præcis, hvilke linjer der er
+      ændret, og godkender, før ændringen gælder for alle. Så forsvinder de gode prompts ikke, når en kollega skifter job.
+    </p>
+
+    <div class="note">
+      <span class="label">Før du deler noget</span>
+      Hold repoet privat, og læg aldrig persondata, kundedata eller interne dokumenter i det.
+      På kurset øver vi som privatpersoner med fiktive eksempler. Et fælles repo på jobbet kræver,
+      at arbejdspladsen har godkendt både GitHub og Claude, og fælles skills for et helt team kræver typisk
+      en Claude-plan til virksomheder.
+    </div>
+
+    <div class="explain">
+      <span class="label">Kan du selv?</span>
+      Kan du forklare en kollega forskellen på en prompt, du skriver hver gang, og en skill, der ligger i et repo?
+      Det er hele pointen: én person skriver opskriften, og alle andre kan bruge den.
+    </div>
+  </section>
+
   <hr>
 
   <section id="forklaring">
@@ -245,6 +327,7 @@ Alt indhold skal være på dansk.</div>
       <li><a href="https://docs.github.com/en/get-started/start-your-journey/hello-world" target="_blank" rel="noopener">GitHubs Hello World-guide</a>, den officielle begynderøvelse</li>
       <li><a href="https://docs.github.com/en/pages" target="_blank" rel="noopener">GitHub Pages-dokumentationen</a> om udgivelse af sider fra et repo</li>
       <li><a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a>, agenten fra øvelserne</li>
+      <li>Øvelse 5 er inspireret af Charlie Hills’ nyhedsbrev <em>MarTech AI</em>, »GitHub for dummies (it’s just a folder)«, 29. november 2026</li>
     </ul>
   </section>
 
