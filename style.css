@@ -2066,3 +2066,15 @@ html.soeg-aaben { overflow: hidden; }
 @media (prefers-color-scheme: dark) {
   .uncanny-graf { --ug-bevaeg: #36a67e; --ug-stille: #4a90e2; }
 }
+
+/* Lektionsplanen på undervisersiden */
+.lektionsplan td:first-child { white-space: nowrap; }
+.lp-pause { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
+.lp-frokost td { background: var(--amber-soft); }
+.lp-link { font-size: 0.85rem; font-weight: 400; margin-left: 0.4rem; }
+@media print {
+  .lektionsplan { font-size: 10pt; }
+  #lektionsplan h3 { break-after: avoid; }
+  .lektionsplan { break-inside: avoid; }
+}
+.lp-dias { white-space: nowrap; }
