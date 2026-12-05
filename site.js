@@ -248,24 +248,54 @@ function paginationLink(page, dir, hash) {
   if (!inner) return;
   var MENU = [
     { file: 'index.html', label: 'Forside' },
-    { label: 'Kursusdage', children: [
-      { file: 'kursusprogram.html', label: 'Kursusprogram' },
-      { file: 'dag-1.html', label: 'Dag 1' },
-      { file: 'dag-2.html', label: 'Dag 2' },
-      { file: 'dag-3.html', label: 'Dag 3' },
-      { file: 'dag-4.html', label: 'Dag 4' },
-      { file: 'proeven.html', label: 'Prøven' }
+    { file: 'kursusprogram.html', label: 'Kursusprogram' },
+    { label: 'Dag 1', children: [
+      { file: 'dag-1.html', label: 'Gå til dag 1', primary: true },
+      { heading: 'Mine udvidelser til dagen' },
+      { file: 'modul-1-lovable.html', label: 'Modul 1: Lovable' },
+      { file: 'modul-3-ai-i-hverdagen.html', label: 'Modul 2: Hverdagen' },
+      { file: 'modul-6-forstaa-ai.html', label: 'Modul 6: Teorien' },
+      { file: 'flere-vaerktoejer.html', label: 'Flere værktøjer' }
     ] },
-    { file: 'modul-1-lovable.html', label: 'Modul 1: Lovable' },
-    { file: 'modul-3-ai-i-hverdagen.html', label: 'Modul 2: Hverdagen' },
-    { file: 'modul-3b-copilot-agenter.html', label: 'Modul 3: Agenter' },
-    { file: 'modul-4-automatisering.html', label: 'Modul 4: Automatisering' },
-    { file: 'modul-5-andre-modaliteter.html', label: 'Modul 5: NotebookLM' },
-    { file: 'modul-6-forstaa-ai.html', label: 'Modul 6: Teorien' },
+    { label: 'Dag 2', children: [
+      { file: 'dag-2.html', label: 'Gå til dag 2', primary: true },
+      { heading: 'Mine udvidelser til dagen' },
+      { file: 'modul-6-forstaa-ai.html', label: 'Modul 6: Teorien' },
+      { file: 'modul-5-andre-modaliteter.html', label: 'Modul 5: NotebookLM' },
+      { file: 'modul-3b-copilot-agenter.html', label: 'Modul 3: Agenter' },
+      { file: 'modul-3-ai-i-hverdagen.html', label: 'Modul 2: Hverdagen' },
+      { file: 'flere-vaerktoejer.html', label: 'Flere værktøjer' }
+    ] },
+    { label: 'Dag 3', children: [
+      { file: 'dag-3.html', label: 'Gå til dag 3', primary: true },
+      { heading: 'Mine udvidelser til dagen' },
+      { file: 'modul-6-forstaa-ai.html', label: 'Modul 6: Teorien' },
+      { file: 'modul-3-ai-i-hverdagen.html', label: 'Modul 2: Hverdagen' },
+      { file: 'modul-3b-copilot-agenter.html', label: 'Modul 3: Agenter' },
+      { file: 'teknik.html', label: 'Til de tekniske' }
+    ] },
+    { label: 'Dag 4', children: [
+      { file: 'dag-4.html', label: 'Gå til dag 4', primary: true },
+      { heading: 'Mine udvidelser til dagen' },
+      { file: 'modul-4-automatisering.html', label: 'Modul 4: Automatisering' },
+      { file: 'modul-6-forstaa-ai.html', label: 'Modul 6: Teorien' },
+      { file: 'papirklips.html', label: 'Fordybelse: Papirklipsen' },
+      { file: 'modul-5-andre-modaliteter.html', label: 'Modul 5: NotebookLM' },
+      { file: 'modul-1-lovable.html', label: 'Modul 1: Lovable' }
+    ] },
+    { file: 'proeven.html', label: 'Prøven' },
+    { label: 'Moduler', children: [
+      { file: 'modul-1-lovable.html', label: 'Modul 1: Lovable' },
+      { file: 'modul-3-ai-i-hverdagen.html', label: 'Modul 2: Hverdagen' },
+      { file: 'modul-3b-copilot-agenter.html', label: 'Modul 3: Agenter' },
+      { file: 'modul-4-automatisering.html', label: 'Modul 4: Automatisering' },
+      { file: 'modul-5-andre-modaliteter.html', label: 'Modul 5: NotebookLM' },
+      { file: 'modul-6-forstaa-ai.html', label: 'Modul 6: Teorien' },
+      { file: 'modul-2-github-claude.html', label: 'Ekstra: GitHub + Claude Code' }
+    ] },
     { label: 'Mere', children: [
       { file: 'oversigt.html', label: 'Oversigt og stikord' },
       { file: 'flere-vaerktoejer.html', label: 'Flere værktøjer' },
-      { file: 'modul-2-github-claude.html', label: 'Ekstra: GitHub + Claude Code' },
       { file: 'teknik.html', label: 'Til de tekniske' },
       { file: 'papirklips.html', label: 'Fordybelse: Papirklipsen' },
       { file: 'evaluering.html', label: 'Evaluering' }
@@ -285,10 +315,19 @@ function paginationLink(page, dir, hash) {
       drop.className = 'nav-dropdown';
       var groupActive = false;
       item.children.forEach(function (c) {
+        if (c.heading) {
+          var h = document.createElement('span');
+          h.className = 'nav-dropdown-heading';
+          h.textContent = c.heading;
+          drop.appendChild(h);
+          return;
+        }
         var a = document.createElement('a');
         a.href = c.file;
         a.textContent = c.label;
-        if (c.file === pageFile) { a.className = 'active'; groupActive = true; }
+        if (c.primary) a.classList.add('nav-primary');
+        // En dag er kun aktiv på sin egen side, ikke på modulerne under den.
+        if (c.file === pageFile && (c.primary || !item.label.match(/^Dag /))) { a.classList.add('active'); groupActive = true; }
         drop.appendChild(a);
       });
       if (groupActive) btn.classList.add('active');

@@ -2078,3 +2078,12 @@ html.soeg-aaben { overflow: hidden; }
   .lektionsplan { break-inside: avoid; }
 }
 .lp-dias { white-space: nowrap; }
+
+/* Overskrift og hovedlink i rullemenuerne */
+.nav-dropdown-heading { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); margin-top: 0.3rem; }
+.nav-dropdown a.nav-primary { font-weight: 700; color: var(--fg); }
+
+/* Læs-linjer med litteratur ved programpunkter og øvelser */
+.laes { display: inline-block; margin-top: 0.3rem; font-size: 0.88rem; color: var(--muted); }
+p.laes { display: block; margin: 0.2rem 0 0.6rem; }
+.laes .maerke { font-size: 0.7rem; }
