@@ -31,3 +31,23 @@ Fra et LinkedIn-opslag af Ruben Hassid, gemt 28. november 2026. Alle links føre
 - **Ekstramodulet om GitHub og Claude Code:** nr. 5 og 14.
 - **Prompting på dag 1-3:** nr. 6 og 17, hvis en kort engelsk kilde om bedre svar er nyttig.
 - **AI i de forkerte hænder på dag 4:** nr. 13 om phishing.
+
+## Google AI Studio
+
+[Google AI Studio](https://aistudio.google.com/), gemt 7. december 2026. Googles gratis værktøj i browseren til Gemini-modellerne: chat med indstillinger, Build (byg en app med ord), billeder, video, tale og Live.
+
+> **Vurdering:** Passer kun ét sted for alvor. Brug det ikke som nyt spor; evalueringen viste, at GitHub og Claude var for teknisk, og AI Studio ligner et udviklerværktøj.
+
+### Mulige steder på kurset
+
+- **Dag 3, temperaturen (dias 23-31):** Den stærkeste brug. Almindelige chatbots lader dig ikke skrue på temperaturen, men det gør AI Studio. Kort demo fra underviserens skærm: samme prompt ved lav og høj temperatur, og evt. en systeminstruktion.
+- **Modul 1, "Løbet tør for Lovable credits?":** Build som gratis alternativ. Allerede lagt ind på siden.
+- **Ikke** i Modul 5 eller Modul 3. Det overlapper med de nuværende værktøjer og Gemini Gems.
+
+### Forbehold
+
+- Vilkårene: »Do not submit sensitive, confidential, or personal information to the Unpaid Services.« Kun fiktive data.
+- Google kalder det et værktøj til udviklere »for professional or business purposes«, og man skal være 18 år.
+- Arbejdskonti i Google Workspace kan være spærret. Brug en privat Google-konto.
+- Den gratis brug har dagskvoter, så et helt hold på én gang kan ramme loftet.
+- Direkte link til en ny chat (ikke afprøvet): https://aistudio.google.com/prompts/new_chat
