@@ -266,35 +266,35 @@
           "url": "teknik.html#spor-c"
         },
         {
-          "dias": 20,
+          "dias": 21,
           "type": "erstat",
           "titel": "Modul 3: Byg agenten",
           "tekst": "Byg en agent i Copilot til en opgave fra dit eget job.",
           "url": "modul-3b-copilot-agenter.html#oevelse-2"
         },
         {
-          "dias": 21,
+          "dias": 22,
           "type": "erstat",
           "titel": "Modul 5: Byg din notesbog",
           "tekst": "RAG forklaret er abstrakt. RAG prøvet tager 20 minutter.",
           "url": "modul-5-andre-modaliteter.html#oevelse-1"
         },
         {
-          "dias": 136,
+          "dias": 137,
           "type": "erstat",
           "titel": "Modul 4: Find din gentagelse",
           "tekst": "En metode til at finde den rigtige opgave at automatisere.",
           "url": "modul-4-automatisering.html#oevelse-1"
         },
         {
-          "dias": 147,
+          "dias": 148,
           "type": "erstat",
           "titel": "Modul 4: Byg dit første flow",
           "tekst": "Beskriv den ikke. Byg den. 30 minutter, og den kører.",
           "url": "modul-4-automatisering.html#oevelse-2"
         },
         {
-          "dias": 169,
+          "dias": 170,
           "type": "udvid",
           "titel": "Modul 4: Fortæl det videre",
           "tekst": "Det spreder sig, når du kan forklare det uden fagsprog.",
@@ -302,7 +302,7 @@
         }
       ],
       "evaluering": {
-        "efter_dias": 22,
+        "efter_dias": 23,
         "dag": "samlet",
         "skabelon_dias": 5,
         "skabelonbilleder": false,
