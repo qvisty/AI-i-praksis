@@ -51,3 +51,7 @@ Fra et LinkedIn-opslag af Ruben Hassid, gemt 28. november 2026. Alle links føre
 - Arbejdskonti i Google Workspace kan være spærret. Brug en privat Google-konto.
 - Den gratis brug har dagskvoter, så et helt hold på én gang kan ramme loftet.
 - Direkte link til en ny chat (ikke afprøvet): https://aistudio.google.com/prompts/new_chat
+
+## Claus Nygaard: AI-agenter beskytter
+
+[AI-agenter beskytter](https://www.linkedin.com/pulse/ai-agenter-beskytter-claus-nygaard-c4rxe), artikel på LinkedIn af Claus Nygaard, gemt 19. december 2026. Gemt som kilde. Ikke læst eller vurderet endnu.
